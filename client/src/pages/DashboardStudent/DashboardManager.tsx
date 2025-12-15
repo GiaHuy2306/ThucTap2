@@ -1,4 +1,4 @@
-import SideBarManager from "../SideBarManager";
+import SideBarManager from "../../components/layout/SideBarManager";
 import Card from "./Card";
 import HeaderDashboard from "./HeaderDashboard";
 

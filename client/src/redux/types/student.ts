@@ -2,7 +2,12 @@ export interface Student {
   id: number;
   studentCode: string;
   name: string;
-  birthday: string
+  birthday: string;
+  className: string;
+  gender: string;
+  address: string;
   email: string;
-  className: string
 }
+
+// Dùng cho form (không có id)
+export type StudentForm = Omit<Student, "id">;

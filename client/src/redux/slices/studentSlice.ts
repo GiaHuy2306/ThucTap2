@@ -1,6 +1,6 @@
 import { createSlice, createAsyncThunk } from "@reduxjs/toolkit";
 import { studentApi } from "../api/managerStudentApi";
-import type { Student } from "../types/student";
+import type { Student, StudentForm } from "../types/student";
 
 // --- ASYNC ACTION ---
 export const fetchStudents = createAsyncThunk<Student[]>(
@@ -11,15 +11,15 @@ export const fetchStudents = createAsyncThunk<Student[]>(
   }
 );
 
-export const addStudent = createAsyncThunk<Student, Student>(
+export const addStudent = createAsyncThunk<Student, StudentForm>(
   "students/add",
-  async (data) => {
+  async (data: StudentForm) => {
     const res = await studentApi.create(data);
     return res.data;
   }
 );
 
-export const updateStudent = createAsyncThunk<Student, { id: number, data: Student}>(
+export const updateStudent = createAsyncThunk<Student, { id: number, data: StudentForm}>(
   "students/update",
   async ({ id, data }) => {
     const res = await studentApi.update(id, data);
@@ -57,8 +57,12 @@ const studentSlice = createSlice({
         state.list.push(action.payload);
       })
       .addCase(updateStudent.fulfilled, (state, action) => {
-        const index = state.list.findIndex(s => s.id === action.payload.id);
-        state.list[index] = action.payload;
+        const index = state.list.findIndex(
+          (s) => s.id === action.payload.id
+        );
+        if (index !== -1) {
+          state.list[index] = action.payload;
+        }
       })
       .addCase(deleteStudent.fulfilled, (state, action) => {
         state.list = state.list.filter(s => s.id !== action.payload);

@@ -9,7 +9,6 @@ export default function StudentDetail() {
     email: "tranvanb@gmail.com",
     avatar:
       "https://i.pinimg.com/736x/8e/b2/41/8eb241f7bb5f002abbd23ed7ac740e17.jpg",
-    guardian: "Trần Văn A (Bố)",
   };
 
   return (
@@ -40,9 +39,7 @@ export default function StudentDetail() {
           />
 
           <div>
-            <h2 className="text-2xl font-bold text-gray-800">
-              {student.name}
-            </h2>
+            <h2 className="text-2xl font-bold text-gray-800">{student.name}</h2>
             <p className="text-gray-500">Student ID: {student.id}</p>
 
             <span className="inline-block mt-3 bg-blue-100 text-blue-600 px-3 py-1 rounded-full text-sm">
@@ -61,22 +58,19 @@ export default function StudentDetail() {
 
           <div className="bg-gray-50 p-5 rounded-xl border">
             <p className="text-sm text-gray-500">Email</p>
-            <p className="text-lg font-semibold text-gray-700">{student.email}</p>
+            <p className="text-lg font-semibold text-gray-700">
+              {student.email}
+            </p>
           </div>
 
           <div className="bg-gray-50 p-5 rounded-xl border">
             <p className="text-sm text-gray-500">Số điện thoại</p>
-            <p className="text-lg font-semibold text-gray-700">{student.phone}</p>
-          </div>
-
-          <div className="bg-gray-50 p-5 rounded-xl border">
-            <p className="text-sm text-gray-500">Người giám hộ</p>
             <p className="text-lg font-semibold text-gray-700">
-              {student.guardian}
+              {student.phone}
             </p>
           </div>
 
-          <div className="col-span-2 bg-gray-50 p-5 rounded-xl border">
+          <div className="bg-gray-50 p-5 rounded-xl border">
             <p className="text-sm text-gray-500">Địa chỉ</p>
             <p className="text-lg font-semibold text-gray-700">
               {student.address}
@@ -87,7 +81,9 @@ export default function StudentDetail() {
 
       {/* Enrolled Classes */}
       <div className="mt-10">
-        <h2 className="text-xl font-bold mb-4 text-gray-800">Enrolled Classes</h2>
+        <h2 className="text-xl font-bold mb-4 text-gray-800">
+          Enrolled Classes
+        </h2>
 
         <div className="grid grid-cols-3 gap-5">
           <div className="bg-white p-5 rounded-xl shadow border hover:shadow-md transition">

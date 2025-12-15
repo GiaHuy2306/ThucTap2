@@ -1,17 +1,19 @@
 import { useEffect } from "react";
-import { useDispatch, useSelector } from "react-redux";
 import { fetchStudents, deleteStudent } from "../../redux/slices/studentSlice";
-import editIcon from "../icon/edit.png";
-import trashIcon from "../icon/trash.png";
-import type { RootState } from "../../redux/store";
+import { useAppDispatch, useAppSelector } from "../../redux/hook";
+import editIcon from "../../assets/icon/edit.png";
+import trashIcon from "../../assets/icon/trash.png";
+type Props = {
+  onEdit: (student: any) => void;
+};
 
-export function ListStudent() {
-  const dispatch = useDispatch();
-  const { list, loading } = useSelector((state: RootState) => state.students);
+export function StudentTable({ onEdit }: Props) {
+  const dispatch = useAppDispatch();
+  const { list, loading } = useAppSelector((state) => state.students);
 
   useEffect(() => {
-    dispatch(fetchStudents() as any); // load danh sách khi mở trang
-  }, []);
+    dispatch(fetchStudents() as any);
+  }, [dispatch]);
 
   if (loading) return <p>Loading...</p>;
 
@@ -36,6 +38,7 @@ export function ListStudent() {
               <td className="p-2">{item.name}</td>
               <td className="p-2">{item.birthday}</td>
               <td className="p-2">{item.className}</td>
+
               <td className="p-2">
                 <a
                   href={`/students/${item.id}`}
@@ -46,8 +49,8 @@ export function ListStudent() {
               </td>
 
               <td className="p-2 text-center flex gap-2 justify-center">
-                {/* EDIT BUTTON */}
-                <button onClick={() => alert("Open edit form! (sẽ làm sau)")}>
+                {/* EDIT */}
+                <button onClick={() => onEdit(item)}>
                   <img src={editIcon} alt="Edit" className="w-6" />
                 </button>
 

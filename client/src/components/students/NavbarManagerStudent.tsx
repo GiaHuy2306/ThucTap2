@@ -27,9 +27,6 @@ export default function NavbarManagerStudent() {
           <option value="c">Class C</option>
         </select>
       </div>
-      <div>
-        
-      </div>
     </div>
   );
 }

@@ -1,6 +1,6 @@
-import studentTotalIcon from "../icon/totalStudent.png";
-import courseTotalIcon from "../icon/courseTheme.png";
-import classTotalIcon from "../icon/classTheme.png";
+import studentTotalIcon from "../../assets/icon/totalStudent.png";
+import courseTotalIcon from "../../assets/icon/courseTheme.png";
+import classTotalIcon from "../../assets/icon/classTheme.png";
 
 export default function Card() {
   return (

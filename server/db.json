@@ -1,19 +1,17 @@
 {
   "students": [
     {
-      "id": 1,
       "studentCode": "SV0001",
       "name": "Nguyễn Văn An",
       "birthday": "2006-06-20",
+      "className": "CNTT1",
       "gender": "Nam",
       "address": "Hà Nội",
-      "phone": "0988123456",
-      "email": "an.nguyen@example.com",
-      "className": "CNTT1",
-      "courses": ["Toán", "Văn", "Tiếng Anh"]
+      "email": "annguyen@gmail.com",
+      "id": "1"
     },
     {
-      "id": 2,
+      "id": "2",
       "studentCode": "SV0002",
       "name": "Trần Thị Bình",
       "birthday": "2006-03-15",
@@ -22,19 +20,21 @@
       "phone": "0912345678",
       "email": "binh.tran@example.com",
       "className": "CNTT2",
-      "courses": ["Lý", "Hóa", "Sinh"]
+      "courses": [
+        "Lý",
+        "Hóa",
+        "Sinh"
+      ]
     },
     {
-      "id": 3,
       "studentCode": "SV0003",
-      "name": "Phạm Minh Khôi",
-      "birthday": "2005-12-01",
-      "gender": "Nam",
-      "address": "Đà Nẵng",
-      "phone": "0905123456",
-      "email": "khoi.pham@example.com",
+      "name": "Lê Thị A",
+      "birthday": "2007-02-15",
       "className": "CNTT1",
-      "courses": ["Toán", "Tin", "Tiếng Anh"]
+      "gender": "",
+      "address": "Thanh Hóa",
+      "email": "thile@gmail.com",
+      "id": "4906"
     }
   ]
 }

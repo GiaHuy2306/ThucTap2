@@ -1,15 +1,15 @@
 import { NavLink } from "react-router-dom";
 
-import studentIcon from "./icon/studentIcon.png";
-import mankaiLogo from "./icon/Frame 10.png";
-import classIcon from "./icon/class.png";
-import teacherIcon from "./icon/studentIcon.png";
-import courseIcon from "./icon/course.png";
-import periodIcon from "./icon/period.png";
-import questionIcon from "./icon/question.png";
-import examIcon from "./icon/exam.png";
-import statisticIcon from "./icon/statistic.png";
-import dashboardIcon from "./icon/dashboard.png"
+import studentIcon from "../../assets/icon/studentIcon.png";
+import mankaiLogo from "../../assets/icon/Frame 10.png";
+import classIcon from "../../assets/icon/class.png";
+import teacherIcon from "../../assets/icon/studentIcon.png";
+import courseIcon from "../../assets/icon/course.png";
+import periodIcon from "../../assets/icon/period.png";
+import questionIcon from "../../assets/icon/question.png";
+import examIcon from "../../assets/icon/exam.png";
+import statisticIcon from "../../assets/icon/statistic.png";
+import dashboardIcon from "../../assets/icon/dashboard.png"
 
 export default function SideBarManagerStudent() {
   const menu = [

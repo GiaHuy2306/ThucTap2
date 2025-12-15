@@ -1,4 +1,8 @@
-export default function HeaderManagerStudent() {
+type Props = {
+  onAdd: () => void;
+};
+
+export default function StudentHeader({onAdd}: Props) {
   return (
     <div className="flex items-center justify-between px-6 py-4 border-b">
       <div>
@@ -7,7 +11,7 @@ export default function HeaderManagerStudent() {
       </div>
 
       <div className="flex items-center gap-5">
-        <button className="bg-blue-500 text-white px-4 py-1 rounded-md">Add Student</button>
+        <button onClick={onAdd} className="bg-blue-500 text-white px-4 py-1 rounded-md">Add Student</button>
       </div>
     </div>
   );

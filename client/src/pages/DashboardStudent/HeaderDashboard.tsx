@@ -1,4 +1,4 @@
-import bellIcon from "../icon/bell.png"
+import bellIcon from "../../assets/icon/bell.png"
 
 export default function HeaderDashboard() {
   return (

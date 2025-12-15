@@ -1,5 +1,5 @@
-import editIcon from '../icon/edit.png'
-import trashIcon from '../icon/trash.png'
+import editIcon from '../../assets/icon/edit.png'
+import trashIcon from '../../assets/icon/trash.png'
 
 export function ListTeacher() {
   return (

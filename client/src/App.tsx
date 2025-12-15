@@ -1,8 +1,8 @@
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import ManagerStudent from "./components/ManagerStudent/ManagerStudent";
-import ManagerTeacher from "./components/ManagerTeacher/ManagerTeacher";
-import Dashboard from "./components/DashboardStudent/DashboardManager";
-import StudentDetail from "./components/ManagerStudent/StudentDetail";
+import ManagerStudent from "./pages/ManagerStudent/ManagerStudent";
+import ManagerTeacher from "./pages/ManagerTeacher/ManagerTeacher";
+import Dashboard from "./pages/DashboardStudent/DashboardManager";
+import StudentDetail from "./pages/ManagerStudent/StudentDetail";
 
 export default function App() {
   return (

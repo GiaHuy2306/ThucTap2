@@ -1,7 +1,7 @@
 import HeaderManagerTeacher from "./HeaderManagerTeacher";
 import { ListTeacher } from "./ListTeacher";
-import NavbarManagerStudent from "../ManagerStudent/NavbarManagerStudent";
-import SideBarManager from "../SideBarManager";
+import NavbarManagerStudent from "../../components/students/NavbarManagerStudent";
+import SideBarManager from "../../components/layout/SideBarManager";
 
 export default function ManagerStudent() {
   return (
